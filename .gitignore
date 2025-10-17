@@ -1,0 +1,76 @@
+# ROS 2 Build and Install Directories
+build/
+install/
+log/
+
+# Colcon ignore files
+COLCON_IGNORE
+
+# CMake build artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestConfiguration.ini
+CTestCustom.cmake
+CTestTestfile.cmake
+install_manifest.txt
+*.cmake
+!CMakeLists.txt
+
+# Compiled executables and object files
+*.o
+*.so
+*.a
+*.dylib
+*.exe
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# ROS specific
+*.bag
+*.db3
+*.mcap
+
+# Devel space (ROS 1 legacy, but good to have)
+devel/
+
+# Package build artifacts
+*.deb
+*.rpm
+
+# Environment setup files (generated)
+setup.bash
+setup.sh
+setup.zsh
+setup.ps1
+local_setup.*
+
+# Ament specific
+ament_cmake_*
+
+# Testing artifacts
+
+Testing/
+
+# Documentation build
+doc/build/
+docs/build/
